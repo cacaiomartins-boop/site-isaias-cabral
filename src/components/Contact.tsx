@@ -38,7 +38,6 @@ function Chips({
 
 export default function Contact() {
   const [name, setName] = useState("");
-  const [mode, setMode] = useState("");
   const [period, setPeriod] = useState("");
   const [trap, setTrap] = useState("");
   const [err, setErr] = useState(false);
@@ -53,9 +52,7 @@ export default function Contact() {
     }
     setErr(false);
     let t = `Olá, Isaías! Meu nome é ${name.trim()}. Vim pelo site e gostaria que você me chamasse.`;
-    if (mode === "Online") t += " Prefiro atendimento online.";
-    else if (mode === "Presencial") t += " Prefiro atendimento presencial.";
-    else if (mode) t += " Ainda não decidi entre presencial e online.";
+    t += " Tenho interesse no atendimento online.";
     if (period) t += ` Prefiro o período da ${period.toLowerCase()}.`;
     window.open(waLink(t), "_blank", "noopener,noreferrer");
   };
@@ -95,7 +92,7 @@ export default function Contact() {
             style={{ ["--d" as string]: "150ms" }}
           >
             <h3 className="text-[1.9rem] leading-tight text-white">Prefere que eu te chame?</h3>
-            <p className="mt-2 text-[1rem] text-white/75">Deixe seu nome e a sua preferência. Abro uma conversa no WhatsApp já com a mensagem pronta.</p>
+            <p className="mt-2 text-[1rem] text-white/75">Deixe seu nome e o melhor período. Abro uma conversa no WhatsApp já com a mensagem pronta.</p>
 
             <label htmlFor="nome" className="mt-6 block text-[0.72rem] font-medium uppercase tracking-[0.22em] text-aqua-soft">
               Seu nome
@@ -116,8 +113,7 @@ export default function Contact() {
               </p>
             )}
 
-            <div className="mt-6 grid gap-6 sm:grid-cols-2">
-              <Chips label="Prefiro atendimento" options={["Online", "Presencial", "Ainda não sei"]} value={mode} onChange={setMode} />
+            <div className="mt-6">
               <Chips label="Melhor período" options={["Manhã", "Tarde", "Noite"]} value={period} onChange={setPeriod} />
             </div>
 

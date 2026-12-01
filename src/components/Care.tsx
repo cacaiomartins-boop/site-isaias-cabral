@@ -1,6 +1,6 @@
-import { care, clinic, msg, waLink } from "../data/clinic";
+import { care, msg, waLink } from "../data/clinic";
 import { emphasize } from "../hooks/motion";
-import { Check, Pin, Video, Wallet, WhatsAppIcon } from "./Icons";
+import { Check, Video, Wallet, WhatsAppIcon } from "./Icons";
 
 export default function Care() {
   return (
@@ -9,7 +9,7 @@ export default function Care() {
         <p className="eyebrow" data-reveal="fade">
           <span className="n">05</span>
           <span className="line" />
-          Online e presencial
+          Atendimento online
         </p>
         <h2 className="h2-section max-w-[20ch]" data-reveal>
           {emphasize(care.title)}
@@ -43,26 +43,7 @@ export default function Care() {
             </a>
           </article>
 
-          <div className="grid gap-6 lg:col-span-5 lg:gap-7">
-            {/* presencial */}
-            <article data-reveal style={{ ["--d" as string]: "120ms" }} className="rounded-[2rem] border border-lagoon/12 bg-white p-8 shadow-[0_28px_60px_-34px_rgba(5,86,107,0.4)] sm:p-9 lg:rounded-[2.5rem]">
-              <span className="grid size-12 place-items-center rounded-full bg-mist text-lagoon">
-                <Pin width="1.4rem" height="1.4rem" />
-              </span>
-              <h3 className="mt-5 text-[1.7rem]">{care.presencial.title}</h3>
-              <p className="mt-3 text-[1rem] leading-[1.65]">{care.presencial.text}</p>
-              <p className="mt-4 inline-flex rounded-full border border-lagoon/20 bg-mist px-4 py-1.5 text-[0.85rem] text-lagoon">
-                {clinic.presencial.region}
-                {clinic.presencial.address ? ` · ${clinic.presencial.address}` : " · endereço informado ao agendar"}
-              </p>
-              <div className="mt-6">
-                <a href={waLink(msg.presencial)} target="_blank" rel="noopener noreferrer" className="btn btn-outline">
-                  Agendar no consultório
-                  <span className="sr-only"> (abre o WhatsApp em nova aba)</span>
-                </a>
-              </div>
-            </article>
-
+          <div className="grid content-center gap-6 lg:col-span-5 lg:gap-7">
             {/* pagamento */}
             <article data-reveal style={{ ["--d" as string]: "240ms" }} className="rounded-[2rem] border border-lagoon/12 bg-cream p-8 sm:p-9 lg:rounded-[2.5rem]">
               <span className="grid size-12 place-items-center rounded-full bg-white text-lagoon">

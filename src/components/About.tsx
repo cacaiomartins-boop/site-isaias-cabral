@@ -3,7 +3,7 @@ import { emphasize, useCountUp } from "../hooks/motion";
 import { ArrowRight, WhatsAppIcon } from "./Icons";
 
 function Seal({ className = "" }: { className?: string }) {
-  const text = `PSICÓLOGO CLÍNICO · ${clinic.registry} · ONLINE E PRESENCIAL · `;
+  const text = `PSICÓLOGO CLÍNICO · ${clinic.registry} · ATENDIMENTO ONLINE ·`;
   return (
     <div className={`grid size-[8.5rem] place-items-center rounded-full bg-foam shadow-[0_18px_40px_-18px_rgba(3,45,58,0.5)] ring-1 ring-lagoon/15 sm:size-[9.5rem] ${className}`}>
       <svg viewBox="0 0 200 200" className="absolute inset-0 size-full text-lagoon" aria-hidden="true">

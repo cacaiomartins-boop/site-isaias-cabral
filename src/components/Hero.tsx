@@ -90,7 +90,7 @@ export default function Hero({ go }: { go: boolean }) {
           <p className="hero-in mt-9 text-[0.92rem] text-white/70" style={{ ["--d" as string]: "1250ms" }}>
             {clinic.fullName} · {clinic.registry}
             <br />
-            Online para todo o Brasil · Presencial no Rio de Janeiro
+            Atendimento online para todo o Brasil
           </p>
         </div>
 

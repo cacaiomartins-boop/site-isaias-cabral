@@ -66,7 +66,6 @@ export default function Footer() {
             <h4 className="text-[0.75rem] font-medium uppercase tracking-[0.3em] text-aqua">Atendimento</h4>
             <ul className="mt-5 space-y-2.5 text-white/80">
               <li>Online para todo o Brasil</li>
-              <li>Presencial no Rio de Janeiro</li>
               <li>Adultos e adolescentes (12+)</li>
               <li>Orientação psicanalítica</li>
             </ul>

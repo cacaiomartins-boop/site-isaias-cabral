@@ -19,12 +19,8 @@ export const clinic = {
   instagram: "", // TODO: ele disse que tem Instagram, falta o @
   siteUrl: "", // TODO: preencher quando o domínio estiver definido (canonical, JSON-LD e og:url)
 
-  // TODO: o Doctoralia mostra 5 endereços presenciais sem revelar a rua (e o link dele fala em
-  // Saquarema, enquanto o perfil mostra Duque de Caxias). Confirmar cidades e endereços.
-  presencial: {
-    region: "Rio de Janeiro (RJ)",
-    address: "", // vazio = o site diz "endereço informado ao agendar"
-  },
+  // Atendimento 100% online no momento (sem consultório presencial). Se voltar a atender
+  // presencialmente, recriar o cartão de consultório em Care.tsx e a opção de formato em Contact.tsx.
 
   rating: { value: "5,0", count: 32 },
   emergency: "Em situação de emergência, ligue 188 (CVV) ou 192 (SAMU).",
@@ -37,7 +33,6 @@ export const msg = {
   header: "Olá, Isaías! Vim pelo site e gostaria de agendar uma conversa.",
   geral: "Olá, Isaías! Vim pelo site e gostaria de agendar um horário para terapia.",
   online: "Olá, Isaías! Vim pelo site e gostaria de saber como funciona a terapia online.",
-  presencial: "Olá, Isaías! Vim pelo site e gostaria de saber sobre o atendimento presencial.",
   duvida: "Olá, Isaías! Vim pelo site e tenho uma dúvida antes de agendar:",
   espelho: "Olá, Isaías! Vim pelo site, me reconheci em algumas das frases e gostaria de conversar.",
   sobre: "Olá, Isaías! Vim pelo site e gostaria de agendar minha primeira consulta.",
@@ -57,7 +52,7 @@ export const nav = [
 export const hero = {
   eyebrow: ["Psicólogo clínico", "Orientação psicanalítica", "Adultos e adolescentes"],
   title: ["Um espaço seguro", "para você *se escutar.*"],
-  sub: "Psicoterapia com escuta atenta, sem julgamentos e sem pressa. Online para todo o Brasil e presencial no Rio de Janeiro.",
+  sub: "Psicoterapia com escuta atenta, sem julgamentos e sem pressa. Atendimento online para todo o Brasil.",
   cue: "Role para conhecer",
 };
 
@@ -169,7 +164,7 @@ export const about = {
   paragraphs: [
     "Sou psicólogo clínico e atendo em consultório particular desde 2013. São mais de uma década de escuta, em que aprendi que ninguém muda por pressão. Muda quando se sente acolhido o bastante para olhar para si.",
     "Trabalho com orientação psicanalítica: damos atenção ao que você sente, ao que se repete na sua vida e ao que ainda não encontrou palavras. Não existe fórmula pronta, o caminho é construído com você, no seu ritmo.",
-    "Atendo adultos e adolescentes a partir de 12 anos, online e presencialmente. Minha formação é em Psicologia pela Universidade Gama Filho, e sigo estudando de forma contínua, porque cuidar de pessoas exige estar sempre aprendendo.",
+    "Atendo adultos e adolescentes a partir de 12 anos, de forma online, para todo o Brasil. Minha formação é em Psicologia pela Universidade Gama Filho, e sigo estudando de forma contínua, porque cuidar de pessoas exige estar sempre aprendendo.",
   ],
   facts: [
     { label: "Formação", value: "Psicologia, Universidade Gama Filho (2013)" },
@@ -189,7 +184,7 @@ export const process = {
   title: "Começar pode ser *mais simples do que parece.*",
   sub: "Sem burocracia e sem compromisso. Você dá o primeiro passo com uma mensagem e decide, a cada etapa, se quer continuar.",
   steps: [
-    { n: "01", title: "Uma mensagem", text: "Você me chama no WhatsApp, conta rapidamente o que procura e combinamos dia, horário e formato: online ou presencial." },
+    { n: "01", title: "Uma mensagem", text: "Você me chama no WhatsApp, conta rapidamente o que procura e combinamos o melhor dia e horário para a sua sessão online." },
     { n: "02", title: "A primeira consulta", text: "Uma conversa para nos conhecermos. Sem pressa e sem julgamentos: você fala no seu tempo e eu escuto." },
     { n: "03", title: "Um caminho sob medida", text: "Juntos, entendemos o que traz você até aqui e como o trabalho pode ajudar. Não há fórmula pronta." },
     { n: "04", title: "Sessões regulares", text: "Encontros com a frequência que combinarmos, em um espaço de sigilo e respeito, para você seguir no seu ritmo." },
@@ -198,19 +193,15 @@ export const process = {
 };
 
 export const care = {
-  title: "Presencial, *ou onde você estiver.*",
+  title: "Terapia online, *de onde você estiver.*",
   online: {
     title: "Terapia online",
-    text: "Sessões por videochamada, com a mesma escuta e o mesmo sigilo do consultório. Atendo pessoas de todo o Brasil.",
+    text: "Sessões por videochamada, com a mesma escuta e o mesmo sigilo de um consultório. Atendo pessoas de todo o Brasil, no horário combinado.",
     items: [
       "Videochamada por plataforma segura",
       "Basta um lugar reservado e fones de ouvido",
       "Atendimento para todo o Brasil, conforme as normas do conselho",
     ],
-  },
-  presencial: {
-    title: "Consultório presencial",
-    text: "Atendimento presencial com hora marcada, no Rio de Janeiro. O endereço e o melhor horário são combinados ao agendar.",
   },
   payment: {
     title: "Pagamento",
@@ -239,7 +230,7 @@ export const faq = [
   },
   {
     q: "A terapia online funciona?",
-    a: "Funciona, sim. A sessão acontece por videochamada, com a mesma escuta e o mesmo sigilo do consultório. Só é preciso um lugar reservado, uma boa conexão e, de preferência, fones de ouvido.",
+    a: "Funciona, sim. A sessão acontece por videochamada, com a mesma escuta e o mesmo sigilo de um consultório. Só é preciso um lugar reservado, uma boa conexão e, de preferência, fones de ouvido.",
   },
   {
     q: "O que é a orientação psicanalítica?",

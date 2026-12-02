@@ -47,7 +47,7 @@ export default function Header() {
           className="container-site flex items-center justify-between transition-[height] duration-500"
           style={{ height: scrolled ? "4.25rem" : "5.5rem" }}
         >
-          <a href="#inicio" className="flex items-center gap-3" aria-label={`${clinic.name}, início`} onClick={() => setOpen(false)}>
+          <a href="#inicio" className="flex items-center gap-3" onClick={() => setOpen(false)}>
             <span className="tree h-10" style={{ color: light ? "var(--color-lagoon)" : "#fff" }} aria-hidden="true" />
             <span className="leading-none">
               <span className="block font-display text-[1.5rem] font-light italic">{clinic.name}</span>

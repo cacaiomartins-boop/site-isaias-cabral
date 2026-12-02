@@ -1,10 +1,15 @@
 import { StrictMode } from "react";
-import { createRoot } from "react-dom/client";
+import { createRoot, hydrateRoot } from "react-dom/client";
 import "./index.css";
 import App from "./App";
 
-createRoot(document.getElementById("root")!).render(
+const root = document.getElementById("root")!;
+const app = (
   <StrictMode>
     <App />
-  </StrictMode>,
+  </StrictMode>
 );
+
+// Com a página pré-renderizada (build), o React aproveita o HTML existente; no modo dev ele monta do zero.
+if (root.hasChildNodes()) hydrateRoot(root, app);
+else createRoot(root).render(app);

@@ -116,7 +116,7 @@ export default function Hero({ go }: { go: boolean }) {
             >
               <span className="font-display text-[2.1rem] font-light leading-none text-lagoon">{clinic.rating.value}</span>
               <span className="leading-tight">
-                <span className="flex gap-0.5 text-gold" aria-label="5 de 5 estrelas">
+                <span className="flex gap-0.5 text-gold" role="img" aria-label="5 de 5 estrelas">
                   {Array.from({ length: 5 }).map((_, i) => (
                     <Star key={i} width="0.85rem" height="0.85rem" />
                   ))}

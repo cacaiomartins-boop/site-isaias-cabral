@@ -57,7 +57,6 @@ export default function Manifesto() {
           <p
             className="font-display font-light text-white"
             style={{ fontSize: "clamp(2rem, 4.8vw, 4.1rem)", lineHeight: 1.12, letterSpacing: "-0.015em" }}
-            aria-label={manifesto.text.replace(/\*/g, "")}
           >
             {words.map((w, i) => (
               <span
@@ -66,7 +65,6 @@ export default function Manifesto() {
                   spans.current[i] = el;
                 }}
                 className={`mw ${w.em ? "italic text-aqua" : ""}`}
-                aria-hidden="true"
               >
                 {w.w}{" "}
               </span>

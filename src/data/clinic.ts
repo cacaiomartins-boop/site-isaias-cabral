@@ -17,7 +17,7 @@ export const clinic = {
 
   doctoraliaUrl: "https://www.doctoralia.com.br/perfil/isaias-cabral-da-silva-junior",
   instagram: "", // TODO: ele disse que tem Instagram, falta o @
-  siteUrl: "", // TODO: preencher quando o domínio estiver definido (canonical, JSON-LD e og:url)
+  siteUrl: "https://www.isaiascabral.com.br", // versão principal do domínio (sem barra final)
 
   // Atendimento 100% online no momento (sem consultório presencial). Se voltar a atender
   // presencialmente, recriar o cartão de consultório em Care.tsx e a opção de formato em Contact.tsx.

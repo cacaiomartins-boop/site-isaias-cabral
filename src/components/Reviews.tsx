@@ -44,7 +44,7 @@ export default function Reviews() {
           >
             <span className="font-display text-[3.25rem] font-light leading-[0.85] text-lagoon">{clinic.rating.value}</span>
             <span>
-              <span className="flex gap-1 text-gold" aria-label="5 de 5 estrelas">
+              <span className="flex gap-1 text-gold" role="img" aria-label="5 de 5 estrelas">
                 {Array.from({ length: 5 }).map((_, i) => (
                   <Star key={i} width="1.05rem" height="1.05rem" />
                 ))}

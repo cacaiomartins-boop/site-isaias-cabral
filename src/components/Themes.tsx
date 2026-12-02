@@ -57,7 +57,7 @@ export default function Themes() {
       <ul ref={track} className="track mt-10" aria-label="Temas atendidos">
         {themes.map((t, i) => (
           <li key={t.tag} className="theme-card">
-            <article className="arch relative flex h-[35rem] flex-col items-center bg-white px-7 pb-7 pt-[4.5rem] text-center shadow-[0_1px_1px_rgba(5,86,107,0.04),0_28px_60px_-28px_rgba(5,86,107,0.35)]">
+            <article className="arch relative flex h-[32rem] flex-col items-center bg-white px-7 pb-7 pt-[4rem] text-center shadow-[0_1px_1px_rgba(5,86,107,0.04),0_28px_60px_-28px_rgba(5,86,107,0.35)]">
               <span className="arch pointer-events-none absolute inset-2.5 border border-lagoon/12" aria-hidden="true" />
               <span
                 className="arch pointer-events-none absolute inset-0 opacity-70"
@@ -87,7 +87,7 @@ export default function Themes() {
         ))}
 
         <li className="theme-card">
-          <article className="grain arch relative flex h-[35rem] flex-col items-center overflow-hidden bg-gradient-to-b from-sea via-lagoon to-abyss px-7 pb-8 pt-[4.5rem] text-center text-white" data-theme="dark">
+          <article className="grain arch relative flex h-[32rem] flex-col items-center overflow-hidden bg-gradient-to-b from-sea via-lagoon to-abyss px-7 pb-8 pt-[4rem] text-center text-white" data-theme="dark">
             <span className="tree h-24 text-white" aria-hidden="true" />
             <h3 className="mt-6 text-[1.7rem] leading-tight">Não encontrou o seu tema aqui?</h3>
             <p className="mt-4 text-[0.98rem] leading-[1.6] text-white/85">

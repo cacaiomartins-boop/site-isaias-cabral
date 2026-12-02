@@ -12,7 +12,7 @@ export default function JsonLd() {
         name: clinic.fullName,
         alternateName: clinic.name,
         description:
-          "Psicólogo clínico com orientação psicanalítica. Atendimento online para todo o Brasil, para adultos e adolescentes a partir de 12 anos.",
+          "Psicólogo clínico. Atendimento online para todo o Brasil, para adultos e adolescentes a partir de 12 anos.",
         url,
         image: url ? `${url}/og-image.jpg` : undefined,
         telephone: "+55 21 98399-4616",

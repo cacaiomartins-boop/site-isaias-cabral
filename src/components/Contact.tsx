@@ -58,7 +58,7 @@ export default function Contact() {
   };
 
   return (
-    <section id="contato" className="bg-foam px-2.5 py-16 sm:px-4 sm:py-20 lg:py-24">
+    <section id="contato" className="bg-foam px-4 py-12 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
       <div
         data-theme="dark"
         data-float-avoid
@@ -67,7 +67,7 @@ export default function Contact() {
         <div className="pointer-events-none absolute inset-0 -z-10" style={{ background: "radial-gradient(45% 55% at 12% 20%, rgba(133,245,227,0.22), transparent 70%)" }} aria-hidden="true" />
         <span className="tree pointer-events-none absolute -left-[3%] -bottom-[10%] -z-10 h-[80%] text-white opacity-[0.07]" aria-hidden="true" />
 
-        <div className="container-site grid grid-cols-[minmax(0,1fr)] gap-14 py-20 sm:py-24 lg:grid-cols-12 lg:items-center lg:gap-10 lg:py-28">
+        <div className="container-site grid grid-cols-[minmax(0,1fr)] gap-14 py-16 sm:py-20 lg:grid-cols-12 lg:items-center lg:gap-10 lg:py-20">
           <div className="lg:col-span-6" data-reveal>
             <span className="tree h-16 text-aqua" aria-hidden="true" />
             <h2 className="mt-7 text-white" style={{ fontSize: "clamp(2.3rem, 4.4vw, 4rem)" }}>

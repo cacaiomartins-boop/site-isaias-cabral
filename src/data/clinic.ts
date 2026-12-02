@@ -50,7 +50,7 @@ export const nav = [
 ];
 
 export const hero = {
-  eyebrow: ["Psicólogo clínico", "Orientação psicanalítica", "Adultos e adolescentes"],
+  eyebrow: ["Psicólogo clínico", "Atendimento online", "Adultos e adolescentes"],
   title: ["Um espaço seguro", "para você *se escutar.*"],
   sub: "Psicoterapia com escuta atenta, sem julgamentos e sem pressa. Atendimento online para todo o Brasil.",
   cue: "Role para conhecer",
@@ -213,14 +213,13 @@ export const care = {
 
 export const reviews = [
   { who: "W. V.", text: "Foi a primeira vez que busquei ajuda de um psicólogo e a consulta me surpreendeu positivamente! O Dr. Isaías é muito atencioso, demonstra uma escuta ativa, acolhedora e muita disponibilidade para compreender o que compartilhamos." },
+  // Destaques escolhidos pelo Isaías (02/12/2026): os trechos longos foram encurtados com reticências.
+  { who: "N. D.", text: "Entre o caos e a clareza, encontrei o Isaías. Na escuta dele, fui me ouvindo também. A terapia não só salvou minha vida, ela me devolveu a mim. Ainda há estrada pela frente, mas agora, caminho com mais leveza." },
+  { who: "S. M. B.", text: "Isaías entrou na minha vida num momento em que eu estava me sentindo no fundo do poço. Seu atendimento foi fundamental, sempre atento, acolhedor e seguro, foi me mostrando o caminho de volta… Foi através da terapia com Isaías que entendi que enfrentar as dores nos torna mais fortes." },
+  { who: "R. V.", text: "A terapia me ajudou a me enxergar com mais clareza, a me acolher sem julgamentos e a valorizar quem eu sou de verdade. Ele soube me ouvir com presença, me conduzir com perguntas certeiras e me desafiar no tempo certo. Nunca apressou meus processos." },
+  { who: "B. B.", text: "Profissional completamente atencioso e observador, com atendimento de modo humanizado. Permite que o paciente fique confortável em discorrer sobre suas vivências e contribui no entendimento e esclarecimento de questões do subconsciente…" },
   { who: "M. E.", text: "Ótimo profissional! Muito competente, humano e dedicado. Faz um atendimento acolhedor, transmite segurança e realmente se importa com seus pacientes." },
-  { who: "R. M.", text: "Excelente psicólogo: atencioso, acolhedor e muito humano. Sempre me senti ouvida com respeito e atenção durante as sessões. O ambiente é seguro e confortável para conversar." },
-  { who: "L. S.", text: "No primeiro atendimento, consegui abordar questões difíceis de maneira leve e natural. Sua postura atenciosa e acolhedora faz toda a diferença, passando segurança e criando um espaço onde posso me sentir compreendida e respeitada." },
-  { who: "M. A.", text: "Desde que iniciei o processo terapêutico, me senti super confortável e tranquilo. O Isaías é muito atencioso e vem me ajudando sessão após sessão a me entender melhor." },
   { who: "I. G.", text: "Ele foi pontual, atencioso e demonstra domínio da área. A consulta online foi tranquila e atendeu minha expectativa. Recomendo para quem busca um acompanhamento sério e profissional." },
-  { who: "C.", text: "Profissional muito atencioso, empático, escutando seus pacientes sem qualquer julgamento, demonstrando muita ética." },
-  { who: "L.", text: "Fui acolhido com cuidado e profissionalismo, e saí da consulta me sentindo realmente melhor. Obrigado pelo trabalho impecável." },
-  { who: "S. L.", text: "Excelente profissional! Sempre muito atencioso e aplicado." },
 ];
 
 export const faq = [
